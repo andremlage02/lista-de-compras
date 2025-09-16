@@ -1,5 +1,5 @@
-import { criarItemNaLista } from "./scripts/criarItemNaLista.js";
-import { verificarListaVazia } from "./scripts/verificarListaVazia.js";
+import { criarItemNaLista } from "./criarItemNaLista.js";
+import { verificarListaVazia } from "./verificarListaVazia.js";
 const listaDeCompras = document.getElementById("lista-de-compras");
 const botaoAdicionar = document.getElementById("adicionar-item");
 
